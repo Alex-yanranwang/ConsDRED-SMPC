@@ -46,9 +46,11 @@
       title={Constrained Reinforcement Learning Using Distributional Representation for Trustworthy Quadrotor UAV Tracking Control},
       author={Wang, Yanran and Boyle, David},
       journal={IEEE Transactions on Automation Science and Engineering},
-      year={2024},
+      year={2025},
+      volume={22},
+      number={},
       publisher={IEEE},
-      pages={1-18},
+      pages={5877-5894},
       doi={10.1109/TASE.2024.3432405}
     }</code></pre>
 </div>
